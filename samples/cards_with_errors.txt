@@ -1,0 +1,6 @@
+2 + 2;4
+this line has no separator
+7 * 8;56
+;missing question
+2 + 2;four
+square root of 81;9

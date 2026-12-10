@@ -1,0 +1,7 @@
+DECK	Broken deck
+CARD	q1	a1	1	2026-12-10
+CARD	q2	a2	seven	2026-12-10
+CARD	q3		2	2026-12-10
+CARD	q4	a4	9	2026-12-10
+CARD	q5	a5	1	10.12.2026
+hello world

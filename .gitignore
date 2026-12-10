@@ -1,0 +1,21 @@
+# Build output
+out/
+out-test/
+src/out/
+sources.txt
+
+# Files the app creates while running
+data/app.log*
+data/memorylab.log*
+data/*.bak
+data/*.corrupted-*
+data/settings.properties
+
+# IntelliJ: keep the shared project files, skip personal ones
+.idea/workspace.xml
+.idea/shelf/
+src/.idea/
+src/*.iml
+
+# macOS
+.DS_Store

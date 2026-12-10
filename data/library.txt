@@ -1,0 +1,37 @@
+# MemoryLab library. DECK<TAB>name / CARD<TAB>question<TAB>answer<TAB>box<TAB>next review / DAY<TAB>date<TAB>reviews
+DECK	Java OOP Endterm
+CARD	What does the Observer pattern do?	A subject keeps a list of observers and tells them when it changes.	0	2026-12-09
+CARD	What does the Strategy pattern do?	Puts each algorithm in its own class behind one interface, so they can be swapped.	1	2026-12-08
+CARD	What is a Singleton?	A class with a private constructor and one shared instance from getInstance().	3	2026-12-11
+CARD	MVC stands for?	Model (data + logic), View (windows), Controller (handles user actions).	5	2026-12-18
+CARD	HashMap vs ArrayList for lookup by key?	HashMap: O(1) on average. ArrayList: O(n) search.	2	2026-12-01
+CARD	Why a TreeMap?	It keeps its keys sorted.	4	2026-12-14
+CARD	Checked vs unchecked exception?	Checked must be caught or declared (IOException). Unchecked extend RuntimeException.	1	2026-12-09
+CARD	Why try-with-resources?	It closes the file automatically, even when an exception happens.	5	2026-12-21
+CARD	Why SwingWorker?	Slow work runs in the background, so the window does not freeze.	0	2026-12-09
+CARD	Which thread may update Swing components?	Only the Event Dispatch Thread.	3	2026-12-08
+DECK	Spanish A1
+CARD	hello	hola	5	2026-12-18
+CARD	thank you	gracias	2	2026-12-01
+CARD	please	por favor	4	2026-12-14
+CARD	water	agua	1	2026-12-09
+CARD	house	casa	5	2026-12-21
+CARD	dog	perro	0	2026-12-09
+CARD	cat	gato	3	2026-12-08
+CARD	book	libro	0	2026-12-09
+CARD	friend	amigo	1	2026-12-08
+CARD	good morning	buenos días	3	2026-12-11
+DECK	World Capitals
+CARD	Capital of Kazakhstan	Astana	1	2026-12-10
+CARD	Capital of Japan	Tokyo	5	2026-12-21
+CARD	Capital of Canada	Ottawa	2	2026-12-11
+CARD	Capital of Australia	Canberra	4	2026-12-17
+CARD	Capital of Brazil	Brasília	1	2026-12-10
+CARD	Capital of Turkey	Ankara	2	2026-12-11
+CARD	Capital of Germany	Berlin	3	2026-12-11
+CARD	Capital of Egypt	Cairo	5	2026-12-18
+CARD	Capital of South Korea	Seoul	4	2026-12-17
+CARD	Capital of Uzbekistan	Tashkent	4	2026-12-14
+CARD	DECK	Broken deck	1	2026-12-10
+CARD	CARD	q1 a1 1 2026-12-10	1	2026-12-10
+DAY	2026-12-09	10

@@ -1,0 +1,10 @@
+# Import: select a deck, File > Import cards, choose this file.
+# One card per line: question;answer
+What does JVM stand for?;Java Virtual Machine
+Which keyword creates a subclass?;extends
+Default value of an int field;0
+Name the 4 OOP principles;Encapsulation, Inheritance, Polymorphism, Abstraction
+What does final mean on a class?;It cannot be extended
+Big-O of HashMap.get();O(1) on average
+Which collection keeps keys sorted?;TreeMap
+Capital of Kazakhstan;Astana
